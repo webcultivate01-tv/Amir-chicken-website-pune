@@ -23,6 +23,7 @@ const NewsPage = lazy(() => import("./pages/site/NewsPage"));
 const StoryDetailPage = lazy(() => import("./pages/site/StoryDetailPage"));
 const PrivacyPolicyPage = lazy(() => import("./pages/site/PrivacyPolicyPage"));
 const TermsPage = lazy(() => import("./pages/site/TermsPage"));
+const StoreLocatorPage = lazy(() => import("./pages/site/StoreLocatorPage"));
 
 // production builds set VITE_SERVER_URL="" so API calls go to the same origin (nginx proxies /api and /uploads)
 export const serverUrl = import.meta.env.VITE_SERVER_URL ?? "http://localhost:8000";
@@ -53,6 +54,7 @@ function App() {
           <Route path="/news" element={<NewsPage />} />
           <Route path="/news/:id" element={<StoryDetailPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/stores" element={<StoreLocatorPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="/terms" element={<TermsPage />} />
         </Route>

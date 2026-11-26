@@ -433,14 +433,14 @@ export default function HomePage() {
           LEGACY / NEXT CHAPTER
       ====================================================== */}
 
-      <section className="relative flex flex-col-reverse overflow-hidden bg-[#281719] text-white lg:block lg:h-[80vh] lg:min-h-[560px] lg:max-h-[820px]">
+      <section className="relative flex flex-col-reverse overflow-hidden bg-[#281719] text-white lg:block lg:h-[620px]">
 
         {/* artwork pinned right at full section height, with the same side margin as the text on the left; both dark edges fade into the theme color */}
         <img
           loading="lazy" decoding="async"
           src={oneAmir}
           alt="Amir store and network across Maharashtra"
-          className="block w-11/12 mx-auto [mask-image:linear-gradient(to_top,black_85%,transparent)] lg:absolute lg:top-1/2 lg:mx-0 lg:w-auto lg:-translate-y-1/2 lg:right-[max(4rem,calc((100%-1480px)/2+4rem))] lg:h-[90%] lg:max-w-none lg:[mask-image:linear-gradient(to_right,transparent,black_30%,black_94%,transparent)]"
+          className="block w-11/12 mx-auto [mask-image:linear-gradient(to_top,black_85%,transparent)] lg:absolute lg:top-1/2 lg:mx-0 lg:w-[min(52vw,760px)] lg:-translate-y-1/2 lg:right-[max(4rem,calc((100%-1480px)/2+4rem))] lg:h-auto lg:max-w-none lg:[mask-image:linear-gradient(to_right,transparent,black_30%,black_94%,transparent)]"
         />
 
         <div className="relative mx-auto flex max-w-[1480px] items-center px-6 py-14 sm:px-10 lg:h-full lg:px-16 lg:py-0">

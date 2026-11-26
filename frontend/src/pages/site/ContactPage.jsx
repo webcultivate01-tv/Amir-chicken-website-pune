@@ -242,13 +242,12 @@ export default function ContactPage() {
               </span>
             </a>
 
-            <a
-              href="#"
+            <Link to="/stores"
               className="inline-flex items-center gap-2 rounded-full border border-[#EC1F36] bg-[#EC1F36] px-6 py-3 text-sm font-semibold text-white transition hover:border-[#c8172d] hover:bg-[#c8172d]"
             >
               Find a Store Near You
               <ArrowIcon />
-            </a>
+            </Link>
           </motion.div>
         </motion.div>
       </section>

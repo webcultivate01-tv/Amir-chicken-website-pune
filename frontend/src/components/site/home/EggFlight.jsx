@@ -87,17 +87,9 @@ export default function EggFlight() {
               return;
             }
 
-            // Only play the flight while scrolling top-to-bottom.
-            // Scrolling back up hides it instead of reversing it, and
-            // keeps the plate overlay from reappearing mid-flight.
-            if (self.direction === -1) {
-              source.classList.add("is-flight-hidden");
-              gsap.set(egg, { autoAlpha: 0 });
-              return;
-            }
-
-            // Hide the plate overlay while the travelling egg
-            // takes over. The CSS class is reversible.
+            // The flight is scrubbed, so scrolling back up plays it in
+            // reverse (product card -> plate). Hide the plate overlay
+            // while the travelling egg takes over, in both directions.
             source.classList.add("is-flight-hidden");
 
             const sourceRect = source.getBoundingClientRect();
