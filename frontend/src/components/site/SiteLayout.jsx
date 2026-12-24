@@ -362,7 +362,7 @@ const SiteLayout = () => {
                 {/* Instagram */}
 
                 <a
-                  href="https://www.instagram.com/amirchicken.in/?hl=en"
+                  href="https://www.instagram.com/amirs.freshcut/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Amir's Fresh Cut Instagram"

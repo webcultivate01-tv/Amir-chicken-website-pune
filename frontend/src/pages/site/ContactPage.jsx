@@ -318,7 +318,7 @@ export default function ContactPage() {
                 <div className="flex gap-2">
 
                   <a
-                    href="https://www.instagram.com/amirchicken.in/?hl=en"
+                    href="https://www.instagram.com/amirs.freshcut/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Instagram"

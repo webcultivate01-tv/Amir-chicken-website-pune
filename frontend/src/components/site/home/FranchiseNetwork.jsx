@@ -26,7 +26,7 @@ const pillars = [
     tilt: -5,
     offset: -18,
     image: builtToGrow.Brand,
-    alt: "Modern retail store interior with branded display lighting",
+    alt: "Amir's Fresh Cut storefront with red branded signage",
   },
   {
     number: "02",
@@ -36,7 +36,7 @@ const pillars = [
     tilt: 4,
     offset: 22,
     image: builtToGrow.Supply,
-    alt: "Freight truck on the road carrying fresh stock",
+    alt: "Amir's Fresh Cut refrigerated delivery truck outside a store",
   },
   {
     number: "03",
@@ -46,7 +46,7 @@ const pillars = [
     tilt: -3,
     offset: -10,
     image: builtToGrow.Retail,
-    alt: "Hygienic retail store with organised display shelves",
+    alt: "Amir's Fresh Cut store counter with chilled chicken and mutton display",
   },
   {
     number: "04",
