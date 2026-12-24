@@ -53,7 +53,6 @@ function StatItem({ item, index, progress, reduceMotion }) {
   const opacity = useTransform(progress, [start, end], [0, 1]);
   const y = useTransform(progress, [start, end], [60, 0]);
   const count = useTransform(progress, [start, end + 0.15], [0, 1]);
-  const bar = useTransform(progress, [end - 0.1, end + 0.1], [0, 1]);
 
   return (
     <motion.div
@@ -72,11 +71,6 @@ function StatItem({ item, index, progress, reduceMotion }) {
           reduceMotion={reduceMotion}
         />
       </p>
-
-      <motion.span
-        style={reduceMotion ? undefined : { scaleX: bar }}
-        className="mt-5 h-[3px] w-12 origin-center rounded-full bg-[#EC1F36]"
-      />
 
       <h3 className="mt-5 text-sm font-semibold uppercase tracking-[0.2em] text-[#8F1525]">
         {item.label}
@@ -103,15 +97,6 @@ export default function AmirNumbers() {
     mass: 0.4,
   });
 
-  // Whole-section parallax (continues past center while leaving)
-  const { scrollYProgress: pageProgress } = useScroll({
-    target: sectionRef,
-    offset: ["start end", "end start"],
-  });
-  const ringY = useTransform(pageProgress, [0, 1], [-80, 80]);
-  const ringY2 = useTransform(pageProgress, [0, 1], [100, -100]);
-  const ringRotate = useTransform(pageProgress, [0, 1], [0, 90]);
-
   const headingOpacity = useTransform(progress, [0, 0.3], [0, 1]);
   const headingY = useTransform(progress, [0, 0.3], [40, 0]);
   const lineScale = useTransform(progress, [0.1, 0.5], [0, 1]);
@@ -121,24 +106,6 @@ export default function AmirNumbers() {
       ref={sectionRef}
       className="relative flex items-center overflow-hidden bg-[#F5F3F0] px-6 pb-12 pt-4 sm:px-10 sm:py-14 lg:px-16 lg:py-16"
     >
-      {/* Decorative parallax rings */}
-      {!reduceMotion && (
-        <>
-          <motion.div
-            style={{ y: ringY, rotate: ringRotate }}
-            className="pointer-events-none absolute -left-32 top-10 h-[26rem] w-[26rem] rounded-full border border-[#EC1F36]/15"
-          />
-          <motion.div
-            style={{ y: ringY2 }}
-            className="pointer-events-none absolute -right-40 bottom-0 h-[32rem] w-[32rem] rounded-full border border-[#EC1F36]/10"
-          />
-          <motion.div
-            style={{ y: ringY2 }}
-            className="pointer-events-none absolute -right-24 bottom-16 h-[22rem] w-[22rem] rounded-full border border-[#EC1F36]/10"
-          />
-        </>
-      )}
-
       <div className="relative mx-auto w-full max-w-[1480px]">
         {/* Heading */}
         <motion.div

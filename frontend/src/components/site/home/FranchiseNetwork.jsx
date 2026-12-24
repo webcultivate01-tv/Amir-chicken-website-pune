@@ -76,7 +76,7 @@ const pillars = [
     tilt: 3,
     offset: 18,
     image: builtToGrow.Marketing,
-    alt: "Brand billboard built for visibility and recall",
+    alt: "Amir's Fresh Cut digital marketing campaigns on a laptop and phone",
   },
   {
     number: "07",
@@ -86,7 +86,7 @@ const pillars = [
     tilt: -4,
     offset: -8,
     image: builtToGrow.Trust,
-    alt: "Two partners shaking hands over a trusted deal",
+    alt: "Amir's Fresh Cut staff member handing a tray of fresh chicken to a customer",
   },
 ];
 
